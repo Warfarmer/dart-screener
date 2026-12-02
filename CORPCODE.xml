@@ -450332,13 +450332,6 @@
         <modify_date>20220518</modify_date>
     </list>
     <list>
-        <corp_code>01582981</corp_code>
-        <corp_name>규담</corp_name>
-        <corp_eng_name>kyudam co., ltd</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20220404</modify_date>
-    </list>
-    <list>
         <corp_code>01624791</corp_code>
         <corp_name>드래곤썬컨설팅</corp_name>
         <corp_eng_name>Dragon Sun Consulting Co., Ltd.</corp_eng_name>
@@ -499556,13 +499549,6 @@
         <modify_date>20230216</modify_date>
     </list>
     <list>
-        <corp_code>00930631</corp_code>
-        <corp_name>목포신항만운영</corp_name>
-        <corp_eng_name>Mokpo Newport Terminal Co., Ltd.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20230216</modify_date>
-    </list>
-    <list>
         <corp_code>01407033</corp_code>
         <corp_name>폴리스타</corp_name>
         <corp_eng_name>POLY STAR</corp_eng_name>
@@ -518764,13 +518750,6 @@
         <modify_date>20230109</modify_date>
     </list>
     <list>
-        <corp_code>01133086</corp_code>
-        <corp_name>동일수지</corp_name>
-        <corp_eng_name>DONG IL RESIN</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20230109</modify_date>
-    </list>
-    <list>
         <corp_code>01133165</corp_code>
         <corp_name>새한수지</corp_name>
         <corp_eng_name>SAEHAN RESIN CO.LTD</corp_eng_name>
@@ -519859,13 +519838,6 @@
         <corp_code>01549597</corp_code>
         <corp_name>유니버설디스플레이코퍼레이션코리아</corp_name>
         <corp_eng_name>Universal Display Corporation Korea Limited</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20230222</modify_date>
-    </list>
-    <list>
-        <corp_code>00829061</corp_code>
-        <corp_name>우진산전</corp_name>
-        <corp_eng_name>WOOJIN INDUSTRIAL SYSTEMS CO., LTD</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20230222</modify_date>
     </list>
@@ -522331,13 +522303,6 @@
         <corp_name>아이알큐더스</corp_name>
         <corp_eng_name>IR KUDOS Corporation</corp_eng_name>
         <stock_code> </stock_code>
-        <modify_date>20221213</modify_date>
-    </list>
-    <list>
-        <corp_code>01059605</corp_code>
-        <corp_name>디와이파워</corp_name>
-        <corp_eng_name>DY POWER Corporation</corp_eng_name>
-        <stock_code>210540</stock_code>
         <modify_date>20221213</modify_date>
     </list>
     <list>
@@ -556833,13 +556798,6 @@
         <corp_code>00132673</corp_code>
         <corp_name>성보건설산업</corp_name>
         <corp_eng_name>Seong Bo Construction Industrial Co., Ltd.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20230220</modify_date>
-    </list>
-    <list>
-        <corp_code>01686135</corp_code>
-        <corp_name>에이치비글로벌</corp_name>
-        <corp_eng_name>HB Global Co, Ltd</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20230220</modify_date>
     </list>
@@ -597472,13 +597430,6 @@
         <modify_date>20231204</modify_date>
     </list>
     <list>
-        <corp_code>00353762</corp_code>
-        <corp_name>키이스트</corp_name>
-        <corp_eng_name>KEYEAST Co., Ltd.</corp_eng_name>
-        <stock_code>054780</stock_code>
-        <modify_date>20231208</modify_date>
-    </list>
-    <list>
         <corp_code>01800595</corp_code>
         <corp_name>코크렙제66호위탁관리부동산투자회사</corp_name>
         <corp_eng_name>KOCREF66REIT</corp_eng_name>
@@ -615749,13 +615700,6 @@
         <modify_date>20240321</modify_date>
     </list>
     <list>
-        <corp_code>00162920</corp_code>
-        <corp_name>한일산업</corp_name>
-        <corp_eng_name>HANIL INDUSTRIAL CO., LTD.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20240321</modify_date>
-    </list>
-    <list>
         <corp_code>01738191</corp_code>
         <corp_name>에스케이지씨</corp_name>
         <corp_eng_name>SKGC corporation</corp_eng_name>
@@ -626840,20 +626784,6 @@
         <corp_code>01766468</corp_code>
         <corp_name>에스와이플러스제이차</corp_name>
         <corp_eng_name>syplus2nd corporation</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20230614</modify_date>
-    </list>
-    <list>
-        <corp_code>00404686</corp_code>
-        <corp_name>목포신항만</corp_name>
-        <corp_eng_name>Mokpo New Port Co. Ltd</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20230614</modify_date>
-    </list>
-    <list>
-        <corp_code>00436171</corp_code>
-        <corp_name>제2목포신항만</corp_name>
-        <corp_eng_name>Second Mokpo New Port Co. Ltd.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20230614</modify_date>
     </list>
@@ -649139,13 +649069,6 @@
         <modify_date>20240423</modify_date>
     </list>
     <list>
-        <corp_code>01807729</corp_code>
-        <corp_name>하나33호스팩</corp_name>
-        <corp_eng_name>Hana 33 Special Purpose Acquisition Company</corp_eng_name>
-        <stock_code>475250</stock_code>
-        <modify_date>20240424</modify_date>
-    </list>
-    <list>
         <corp_code>01832169</corp_code>
         <corp_name>한미래인터내셔날</corp_name>
         <corp_eng_name>hanmirae international</corp_eng_name>
@@ -666793,13 +666716,6 @@
         <modify_date>20250214</modify_date>
     </list>
     <list>
-        <corp_code>01895575</corp_code>
-        <corp_name>코드</corp_name>
-        <corp_eng_name>CODE Co., Ltd.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20250214</modify_date>
-    </list>
-    <list>
         <corp_code>01456613</corp_code>
         <corp_name>건강한한우</corp_name>
         <corp_eng_name>Agricultural Corporation Company healthy hanwoo CO., LTD</corp_eng_name>
@@ -667421,13 +667337,6 @@
         <corp_eng_name>NEO </corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20250227</modify_date>
-    </list>
-    <list>
-        <corp_code>00455307</corp_code>
-        <corp_name>케이티커머스</corp_name>
-        <corp_eng_name>KTCommerce .inc</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20250304</modify_date>
     </list>
     <list>
         <corp_code>01732735</corp_code>
@@ -713574,13 +713483,6 @@
         <modify_date>20250114</modify_date>
     </list>
     <list>
-        <corp_code>00349927</corp_code>
-        <corp_name>현대엔지니어링</corp_name>
-        <corp_eng_name>HYUNDAI ENGINEERING CO., LTD</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20250114</modify_date>
-    </list>
-    <list>
         <corp_code>00227290</corp_code>
         <corp_name>경운기술산업</corp_name>
         <corp_eng_name>Kyung Woon Tech Industrial Co., Ltd.</corp_eng_name>
@@ -728631,13 +728533,6 @@
         <modify_date>20260327</modify_date>
     </list>
     <list>
-        <corp_code>00164742</corp_code>
-        <corp_name>현대자동차</corp_name>
-        <corp_eng_name>HYUNDAI MOTOR CO</corp_eng_name>
-        <stock_code>005380</stock_code>
-        <modify_date>20260331</modify_date>
-    </list>
-    <list>
         <corp_code>02022608</corp_code>
         <corp_name>와이케이비지제일차</corp_name>
         <corp_eng_name>YKBG 1st Co., Ltd</corp_eng_name>
@@ -738576,13 +738471,6 @@
         <corp_eng_name>Challenger XXXVIII Securitization Specialty Co., Ltd</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20250529</modify_date>
-    </list>
-    <list>
-        <corp_code>00146630</corp_code>
-        <corp_name>롯데에코월</corp_name>
-        <corp_eng_name>LOTTE Ecowall Corp.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20250530</modify_date>
     </list>
     <list>
         <corp_code>01934801</corp_code>
@@ -763337,13 +763225,6 @@
         <modify_date>20260123</modify_date>
     </list>
     <list>
-        <corp_code>00911229</corp_code>
-        <corp_name>라온로보틱스</corp_name>
-        <corp_eng_name>RAON ROBOTICS Inc.</corp_eng_name>
-        <stock_code>232680</stock_code>
-        <modify_date>20260123</modify_date>
-    </list>
-    <list>
         <corp_code>02006293</corp_code>
         <corp_name>스탠다드컴퍼니</corp_name>
         <corp_eng_name>STANDARD COMPANY Co.,Ltd. </corp_eng_name>
@@ -764845,13 +764726,6 @@
         <corp_code>00811150</corp_code>
         <corp_name>시엠테크놀로지</corp_name>
         <corp_eng_name>CMPartners.Inc</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20260324</modify_date>
-    </list>
-    <list>
-        <corp_code>01452440</corp_code>
-        <corp_name>한온시스템이에프피</corp_name>
-        <corp_eng_name>Hanon Systems EFP Corporation</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20260324</modify_date>
     </list>
@@ -769823,13 +769697,6 @@
         <corp_name>대림통상</corp_name>
         <corp_eng_name>DAELIM TRADING CO.,LTD</corp_eng_name>
         <stock_code>006570</stock_code>
-        <modify_date>20260330</modify_date>
-    </list>
-    <list>
-        <corp_code>00111838</corp_code>
-        <corp_name>대원</corp_name>
-        <corp_eng_name>DAEWON CO., LTD.</corp_eng_name>
-        <stock_code>007680</stock_code>
         <modify_date>20260330</modify_date>
     </list>
     <list>
@@ -776931,13 +776798,6 @@
         <modify_date>20260309</modify_date>
     </list>
     <list>
-        <corp_code>01015364</corp_code>
-        <corp_name>우리투자증권</corp_name>
-        <corp_eng_name>Woori Investment Securities Co., Ltd.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20260309</modify_date>
-    </list>
-    <list>
         <corp_code>00543806</corp_code>
         <corp_name>NorgesBank</corp_name>
         <corp_eng_name>NORGES BANK KOREA</corp_eng_name>
@@ -779539,13 +779399,6 @@
         <corp_name>한울비앤씨</corp_name>
         <corp_eng_name>HanulBnC CO.,LTD</corp_eng_name>
         <stock_code>214870</stock_code>
-        <modify_date>20260325</modify_date>
-    </list>
-    <list>
-        <corp_code>01311310</corp_code>
-        <corp_name>지아이텍</corp_name>
-        <corp_eng_name>G.I.Tech Co.,Ltd.</corp_eng_name>
-        <stock_code>382480</stock_code>
         <modify_date>20260325</modify_date>
     </list>
     <list>
@@ -791449,13 +791302,6 @@
         <modify_date>20260303</modify_date>
     </list>
     <list>
-        <corp_code>00250599</corp_code>
-        <corp_name>신세계까사</corp_name>
-        <corp_eng_name>SHINSEGAECASA Co., ltd.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20260303</modify_date>
-    </list>
-    <list>
         <corp_code>00133858</corp_code>
         <corp_name>세방전지</corp_name>
         <corp_eng_name>SEBANG GLOBAL BATTERY CO.,LTD</corp_eng_name>
@@ -802131,13 +801977,6 @@
         <modify_date>20260331</modify_date>
     </list>
     <list>
-        <corp_code>00353610</corp_code>
-        <corp_name>이니텍</corp_name>
-        <corp_eng_name>INITECH Co., Ltd.</corp_eng_name>
-        <stock_code>053350</stock_code>
-        <modify_date>20260331</modify_date>
-    </list>
-    <list>
         <corp_code>00925967</corp_code>
         <corp_name>이엠티</corp_name>
         <corp_eng_name>Energy Material Technology Co., Ltd.</corp_eng_name>
@@ -803513,13 +803352,6 @@
         <corp_code>00221579</corp_code>
         <corp_name>한국통산</corp_name>
         <corp_eng_name>KOREA TRADING &amp; INDUSTRIES CO.,LTD</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20260212</modify_date>
-    </list>
-    <list>
-        <corp_code>01100370</corp_code>
-        <corp_name>에어서울</corp_name>
-        <corp_eng_name>AIR SEOUL</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20260212</modify_date>
     </list>
@@ -823327,6 +823159,13 @@
         <modify_date>20261008</modify_date>
     </list>
     <list>
+        <corp_code>01895575</corp_code>
+        <corp_name>코드</corp_name>
+        <corp_eng_name>CODE Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
         <corp_code>00156770</corp_code>
         <corp_name>글락소스미스클라인</corp_name>
         <corp_eng_name>GlaxoSmithKline Korea Ltd.</corp_eng_name>
@@ -824153,6 +823992,20 @@
         <modify_date>20261130</modify_date>
     </list>
     <list>
+        <corp_code>01622517</corp_code>
+        <corp_name>한컴유디엠</corp_name>
+        <corp_eng_name>HNACOM UDM Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>00250599</corp_code>
+        <corp_name>신세계까사</corp_name>
+        <corp_eng_name>SHINSEGAECASA Co., ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
         <corp_code>02042125</corp_code>
         <corp_name>베어버드제오차</corp_name>
         <corp_eng_name>NA</corp_eng_name>
@@ -824433,6 +824286,13 @@
         <modify_date>20261130</modify_date>
     </list>
     <list>
+        <corp_code>01133086</corp_code>
+        <corp_name>동일수지</corp_name>
+        <corp_eng_name>DONG IL RESIN</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
         <corp_code>00130189</corp_code>
         <corp_name>서광종합개발</corp_name>
         <corp_eng_name>SEO KWANG ELC. CO. LTD</corp_eng_name>
@@ -824683,6 +824543,34 @@
         <corp_eng_name>ISpartners Inc.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261102</modify_date>
+    </list>
+    <list>
+        <corp_code>00111838</corp_code>
+        <corp_name>대원</corp_name>
+        <corp_eng_name>DAEWON CO., LTD.</corp_eng_name>
+        <stock_code>007680</stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>01686135</corp_code>
+        <corp_name>에이치비글로벌</corp_name>
+        <corp_eng_name>HP RENTAL CO.,LTD</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>02066550</corp_code>
+        <corp_name>동탄구구제일차</corp_name>
+        <corp_eng_name>Dongtan 99 1st Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>02066569</corp_code>
+        <corp_name>동탄구구제이차</corp_name>
+        <corp_eng_name> Dongtan 99 2nd Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
     </list>
     <list>
         <corp_code>02049775</corp_code>
@@ -826134,6 +826022,20 @@
         <modify_date>20261124</modify_date>
     </list>
     <list>
+        <corp_code>00396925</corp_code>
+        <corp_name>엠로</corp_name>
+        <corp_eng_name>EMRO., Incorporated</corp_eng_name>
+        <stock_code>058970</stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>02066347</corp_code>
+        <corp_name>티월드제일백삼십차유동화전문유한회사</corp_name>
+        <corp_eng_name>T-World One Hundred and Thirtieth Securitization Specialty Co.,Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
         <corp_code>02036027</corp_code>
         <corp_name>비앤피월드</corp_name>
         <corp_eng_name>BNP WORLD CO.,LTD.</corp_eng_name>
@@ -826439,13 +826341,6 @@
         <corp_name>아이티엠반도체</corp_name>
         <corp_eng_name>ITM Semiconductor Co., Ltd</corp_eng_name>
         <stock_code>084850</stock_code>
-        <modify_date>20261110</modify_date>
-    </list>
-    <list>
-        <corp_code>00915508</corp_code>
-        <corp_name>스퀘어텍</corp_name>
-        <corp_eng_name>Square Tech Co., Ltd.</corp_eng_name>
-        <stock_code>148250</stock_code>
         <modify_date>20261110</modify_date>
     </list>
     <list>
@@ -830537,6 +830432,13 @@
         <modify_date>20261030</modify_date>
     </list>
     <list>
+        <corp_code>00146630</corp_code>
+        <corp_name>롯데에코월</corp_name>
+        <corp_eng_name>EcoWall Corp.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
         <corp_code>02037831</corp_code>
         <corp_name>팩토리</corp_name>
         <corp_eng_name>factory</corp_eng_name>
@@ -831797,11 +831699,53 @@
         <modify_date>20261119</modify_date>
     </list>
     <list>
-        <corp_code>01622517</corp_code>
-        <corp_name>유디엠</corp_name>
-        <corp_eng_name>HNACOM UDM Co., Ltd.</corp_eng_name>
+        <corp_code>00164742</corp_code>
+        <corp_name>현대자동차</corp_name>
+        <corp_eng_name>HYUNDAI MOTOR CO</corp_eng_name>
+        <stock_code>005380</stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>00353610</corp_code>
+        <corp_name>이니텍</corp_name>
+        <corp_eng_name>INITECH Co., Ltd.</corp_eng_name>
+        <stock_code>053350</stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>01015364</corp_code>
+        <corp_name>우리투자증권</corp_name>
+        <corp_eng_name>Woori Investment Securities Co., Ltd.</corp_eng_name>
         <stock_code> </stock_code>
-        <modify_date>20261130</modify_date>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>01059605</corp_code>
+        <corp_name>디와이파워</corp_name>
+        <corp_eng_name>DY POWER Corporation</corp_eng_name>
+        <stock_code>210540</stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>00353762</corp_code>
+        <corp_name>키이스트</corp_name>
+        <corp_eng_name>KEYEAST Co., Ltd.</corp_eng_name>
+        <stock_code>054780</stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>00915508</corp_code>
+        <corp_name>스퀘어텍</corp_name>
+        <corp_eng_name>Square Tech Co., Ltd.</corp_eng_name>
+        <stock_code>148250</stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>01807729</corp_code>
+        <corp_name>하나33호기업인수목적</corp_name>
+        <corp_eng_name>Hana 33 Special Purpose Acquisition Company</corp_eng_name>
+        <stock_code>475250</stock_code>
+        <modify_date>20261201</modify_date>
     </list>
     <list>
         <corp_code>00769158</corp_code>
@@ -834352,6 +834296,13 @@
         <modify_date>20261117</modify_date>
     </list>
     <list>
+        <corp_code>00162920</corp_code>
+        <corp_name>한일산업</corp_name>
+        <corp_eng_name>HANIL INDUSTRIAL CO., LTD.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
         <corp_code>01452981</corp_code>
         <corp_name>스피덴트</corp_name>
         <corp_eng_name>Spident Co., LTD.</corp_eng_name>
@@ -834940,6 +834891,34 @@
         <modify_date>20261130</modify_date>
     </list>
     <list>
+        <corp_code>01311310</corp_code>
+        <corp_name>지아이텍</corp_name>
+        <corp_eng_name>G.I.Tech Co.,Ltd.</corp_eng_name>
+        <stock_code>382480</stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>01582981</corp_code>
+        <corp_name>규담</corp_name>
+        <corp_eng_name>kyudam co., ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>01100370</corp_code>
+        <corp_name>에어서울</corp_name>
+        <corp_eng_name>AIR SEOUL</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>01452440</corp_code>
+        <corp_name>한온시스템이에프피</corp_name>
+        <corp_eng_name>Hanon Systems EFP Corporation</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
         <corp_code>02036434</corp_code>
         <corp_name>신한인사이트제이차</corp_name>
         <corp_eng_name>na</corp_eng_name>
@@ -835505,6 +835484,13 @@
         <corp_eng_name>sungsoo 3rd co., ltd</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261020</modify_date>
+    </list>
+    <list>
+        <corp_code>00455307</corp_code>
+        <corp_name>케이티커머스</corp_name>
+        <corp_eng_name>KTCommerce .inc</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
     </list>
     <list>
         <corp_code>02041223</corp_code>
@@ -837341,6 +837327,13 @@
         <modify_date>20261130</modify_date>
     </list>
     <list>
+        <corp_code>00911229</corp_code>
+        <corp_name>라온로보틱스</corp_name>
+        <corp_eng_name>RAON ROBOTICS Inc.</corp_eng_name>
+        <stock_code>232680</stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
         <corp_code>02053079</corp_code>
         <corp_name>에스케이케이한국물류</corp_name>
         <corp_eng_name>SKK KOREA LOGITECH CO.,LTD.</corp_eng_name>
@@ -837761,13 +837754,6 @@
         <modify_date>20260709</modify_date>
     </list>
     <list>
-        <corp_code>00396925</corp_code>
-        <corp_name>엠로</corp_name>
-        <corp_eng_name>EMRO., Incorporated</corp_eng_name>
-        <stock_code>058970</stock_code>
-        <modify_date>20260709</modify_date>
-    </list>
-    <list>
         <corp_code>02039370</corp_code>
         <corp_name>에스지씨에이아이인프라</corp_name>
         <corp_eng_name>SGC AI Infra Co., Ltd</corp_eng_name>
@@ -837871,6 +837857,27 @@
         <corp_eng_name>KB-SBI Global Strategic Capital Fund</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20260903</modify_date>
+    </list>
+    <list>
+        <corp_code>00930631</corp_code>
+        <corp_name>목포신항만운영</corp_name>
+        <corp_eng_name>Mokpo Newport Terminal Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>00404686</corp_code>
+        <corp_name>목포신항만</corp_name>
+        <corp_eng_name>Mokpo New Port Co. Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>00436171</corp_code>
+        <corp_name>제2목포신항만</corp_name>
+        <corp_eng_name>Second Mokpo New Port Co. Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
     </list>
     <list>
         <corp_code>02066028</corp_code>
@@ -839992,6 +839999,20 @@
         <corp_eng_name>Hahn &amp; Co. Tanker Holdings Co., Ltd.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20260915</modify_date>
+    </list>
+    <list>
+        <corp_code>00829061</corp_code>
+        <corp_name>우진산전</corp_name>
+        <corp_eng_name>WOOJIN INDUSTRIAL SYSTEMS CO., LTD</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>00349927</corp_code>
+        <corp_name>현대엔지니어링</corp_name>
+        <corp_eng_name>HYUNDAI ENGINEERING CO., LTD</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261201</modify_date>
     </list>
     <list>
         <corp_code>00145880</corp_code>
