@@ -397370,13 +397370,6 @@
         <modify_date>20220225</modify_date>
     </list>
     <list>
-        <corp_code>01459212</corp_code>
-        <corp_name>원준</corp_name>
-        <corp_eng_name>Onejoon Co., Ltd.</corp_eng_name>
-        <stock_code>382840</stock_code>
-        <modify_date>20220225</modify_date>
-    </list>
-    <list>
         <corp_code>01549551</corp_code>
         <corp_name>세광이피에스</corp_name>
         <corp_eng_name>SEKWANGEPS</corp_eng_name>
@@ -571775,13 +571768,6 @@
         <modify_date>20230509</modify_date>
     </list>
     <list>
-        <corp_code>00138279</corp_code>
-        <corp_name>S-Oil</corp_name>
-        <corp_eng_name>S-Oil Corporation</corp_eng_name>
-        <stock_code>010950</stock_code>
-        <modify_date>20230510</modify_date>
-    </list>
-    <list>
         <corp_code>00160418</corp_code>
         <corp_name>한국무브넥스</corp_name>
         <corp_eng_name>KOREA MOVENEX CO., LTD.</corp_eng_name>
@@ -676376,13 +676362,6 @@
         <modify_date>20240327</modify_date>
     </list>
     <list>
-        <corp_code>01003040</corp_code>
-        <corp_name>케이사인</corp_name>
-        <corp_eng_name>KSIGN CO., Ltd.</corp_eng_name>
-        <stock_code>192250</stock_code>
-        <modify_date>20240327</modify_date>
-    </list>
-    <list>
         <corp_code>01824081</corp_code>
         <corp_name>대인이에스티</corp_name>
         <corp_eng_name>DAEINEST Co,.Ltd.</corp_eng_name>
@@ -696744,13 +696723,6 @@
         <corp_eng_name>Eum Accounting Corporation</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20241113</modify_date>
-    </list>
-    <list>
-        <corp_code>01878967</corp_code>
-        <corp_name>관악신용협동조합</corp_name>
-        <corp_eng_name>Gwanak Credit unions</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20241114</modify_date>
     </list>
     <list>
         <corp_code>00970268</corp_code>
@@ -819050,6 +819022,13 @@
         <modify_date>20261112</modify_date>
     </list>
     <list>
+        <corp_code>02067498</corp_code>
+        <corp_name>의왕신용협동조합</corp_name>
+        <corp_eng_name>Uiwang Credit Union</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261204</modify_date>
+    </list>
+    <list>
         <corp_code>02052195</corp_code>
         <corp_name>한국흄관공업</corp_name>
         <corp_eng_name>Korea hume pipe Inc.</corp_eng_name>
@@ -821013,13 +820992,6 @@
         <corp_code>02064376</corp_code>
         <corp_name>토스포용준비법인</corp_name>
         <corp_eng_name>Toss inclusion Preparatory Co., Ltd.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20261120</modify_date>
-    </list>
-    <list>
-        <corp_code>02064385</corp_code>
-        <corp_name>유영지앤아이</corp_name>
-        <corp_eng_name>YU YOUNG G&amp;I</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261120</modify_date>
     </list>
@@ -824538,6 +824510,27 @@
         <modify_date>20261201</modify_date>
     </list>
     <list>
+        <corp_code>02067416</corp_code>
+        <corp_name>프로젝트플랫폼</corp_name>
+        <corp_eng_name>Project Platform Co.,Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261204</modify_date>
+    </list>
+    <list>
+        <corp_code>01878967</corp_code>
+        <corp_name>관악신용협동조합</corp_name>
+        <corp_eng_name>Gwanak Credit unions</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261204</modify_date>
+    </list>
+    <list>
+        <corp_code>02064385</corp_code>
+        <corp_name>유영지앤아이</corp_name>
+        <corp_eng_name>YU YOUNG G&amp;I</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261204</modify_date>
+    </list>
+    <list>
         <corp_code>02049775</corp_code>
         <corp_name>동명에스앤디</corp_name>
         <corp_eng_name>Dongmyung S&amp;D Co., Ltd.</corp_eng_name>
@@ -824718,6 +824711,20 @@
         <corp_eng_name>Health Connect Co., Ltd.</corp_eng_name>
         <stock_code>058530</stock_code>
         <modify_date>20261203</modify_date>
+    </list>
+    <list>
+        <corp_code>00138279</corp_code>
+        <corp_name>S-Oil</corp_name>
+        <corp_eng_name>S-Oil Corporation</corp_eng_name>
+        <stock_code>010950</stock_code>
+        <modify_date>20261204</modify_date>
+    </list>
+    <list>
+        <corp_code>02067522</corp_code>
+        <corp_name>신목신용협동조합</corp_name>
+        <corp_eng_name>SINMOK CREDIT UNION</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261204</modify_date>
     </list>
     <list>
         <corp_code>00349811</corp_code>
@@ -830621,6 +830628,20 @@
         <modify_date>20261202</modify_date>
     </list>
     <list>
+        <corp_code>02067540</corp_code>
+        <corp_name>케이에프아이씨이육일이유동화전문유한회사</corp_name>
+        <corp_eng_name>KFIC 2612 Securitization Specialty Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261204</modify_date>
+    </list>
+    <list>
+        <corp_code>02067559</corp_code>
+        <corp_name>아이피에스에스제육차유동화전문유한회사</corp_name>
+        <corp_eng_name>IPSS 6th Securitization Specialty Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261204</modify_date>
+    </list>
+    <list>
         <corp_code>02040710</corp_code>
         <corp_name>우리투자제1호기업인수목적</corp_name>
         <corp_eng_name>Woori Investment No1 Special Purpose Acquisition Co., LTD.</corp_eng_name>
@@ -830817,13 +830838,6 @@
         <modify_date>20260825</modify_date>
     </list>
     <list>
-        <corp_code>00646705</corp_code>
-        <corp_name>STX리조트</corp_name>
-        <corp_eng_name>STX Resort Corporation</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20260825</modify_date>
-    </list>
-    <list>
         <corp_code>02046936</corp_code>
         <corp_name>동흥테크</corp_name>
         <corp_eng_name>dongheungtec</corp_eng_name>
@@ -830857,6 +830871,20 @@
         <corp_eng_name>Piolink, Inc.</corp_eng_name>
         <stock_code>170790</stock_code>
         <modify_date>20261203</modify_date>
+    </list>
+    <list>
+        <corp_code>01003040</corp_code>
+        <corp_name>케이사인</corp_name>
+        <corp_eng_name>KSIGN CO., Ltd.</corp_eng_name>
+        <stock_code>192250</stock_code>
+        <modify_date>20261204</modify_date>
+    </list>
+    <list>
+        <corp_code>01459212</corp_code>
+        <corp_name>원준</corp_name>
+        <corp_eng_name>Onejoon Co., Ltd.</corp_eng_name>
+        <stock_code>382840</stock_code>
+        <modify_date>20261204</modify_date>
     </list>
     <list>
         <corp_code>01164891</corp_code>
@@ -830969,6 +830997,20 @@
         <corp_eng_name>LORDIN CO.,LTD</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261203</modify_date>
+    </list>
+    <list>
+        <corp_code>02067346</corp_code>
+        <corp_name>수니온</corp_name>
+        <corp_eng_name>Sounion Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261204</modify_date>
+    </list>
+    <list>
+        <corp_code>02067355</corp_code>
+        <corp_name>프로젝트플랫폼엔</corp_name>
+        <corp_eng_name>Project Platform N Co.,Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261204</modify_date>
     </list>
     <list>
         <corp_code>02039990</corp_code>
@@ -834119,6 +834161,13 @@
         <corp_eng_name>GOPIZZA Inc.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261203</modify_date>
+    </list>
+    <list>
+        <corp_code>02067531</corp_code>
+        <corp_name>씨에스엔에이치제일차유동화전문유한회사</corp_name>
+        <corp_eng_name>CSNH 1st Asset Securitization Specialty Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261204</modify_date>
     </list>
     <list>
         <corp_code>01918353</corp_code>
@@ -837558,6 +837607,20 @@
         <modify_date>20261112</modify_date>
     </list>
     <list>
+        <corp_code>02067452</corp_code>
+        <corp_name>와이씨케이피에프브이</corp_name>
+        <corp_eng_name>YCK PFV Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261204</modify_date>
+    </list>
+    <list>
+        <corp_code>02067461</corp_code>
+        <corp_name>비앤디</corp_name>
+        <corp_eng_name>BND LLC</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261204</modify_date>
+    </list>
+    <list>
         <corp_code>00912024</corp_code>
         <corp_name>제이더블유엠티</corp_name>
         <corp_eng_name>JWMT Inc.</corp_eng_name>
@@ -839950,6 +840013,13 @@
         <corp_eng_name>KBB CORPORATION </corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20260918</modify_date>
+    </list>
+    <list>
+        <corp_code>00646705</corp_code>
+        <corp_name>STX리조트</corp_name>
+        <corp_eng_name>STX Resort Corporation</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261204</modify_date>
     </list>
     <list>
         <corp_code>02038423</corp_code>
