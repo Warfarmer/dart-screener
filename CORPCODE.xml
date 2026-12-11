@@ -553148,13 +553148,6 @@
         <modify_date>20230221</modify_date>
     </list>
     <list>
-        <corp_code>00403951</corp_code>
-        <corp_name>신영</corp_name>
-        <corp_eng_name>SHIN YOUNG METAL IND.CO., LTD.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20230221</modify_date>
-    </list>
-    <list>
         <corp_code>01366851</corp_code>
         <corp_name>동북엘앤알</corp_name>
         <corp_eng_name>Dongbuk L&amp;R co., ltd.</corp_eng_name>
@@ -654830,13 +654823,6 @@
         <modify_date>20240628</modify_date>
     </list>
     <list>
-        <corp_code>00613035</corp_code>
-        <corp_name>후레쉬서브</corp_name>
-        <corp_eng_name>Fresh Serve CO.,Ltd</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20240628</modify_date>
-    </list>
-    <list>
         <corp_code>00613044</corp_code>
         <corp_name>생명물식품</corp_name>
         <corp_eng_name>S.M.M.FOODS co.,LTD</corp_eng_name>
@@ -676206,13 +676192,6 @@
         <corp_eng_name>WISEnut, INC.</corp_eng_name>
         <stock_code>096250</stock_code>
         <modify_date>20250205</modify_date>
-    </list>
-    <list>
-        <corp_code>00415594</corp_code>
-        <corp_name>동국S&amp;C</corp_name>
-        <corp_eng_name>DONGKUK STRUCTURES &amp; CONSTRUCTION COMPANY LIMITED</corp_eng_name>
-        <stock_code>100130</stock_code>
-        <modify_date>20240327</modify_date>
     </list>
     <list>
         <corp_code>00495086</corp_code>
@@ -737017,13 +736996,6 @@
         <modify_date>20260305</modify_date>
     </list>
     <list>
-        <corp_code>00446938</corp_code>
-        <corp_name>보나캠프</corp_name>
-        <corp_eng_name>BONACAMP Co.,Ltd</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20260305</modify_date>
-    </list>
-    <list>
         <corp_code>00319847</corp_code>
         <corp_name>레오니와이어링시스템즈코리아</corp_name>
         <corp_eng_name>Leoni wiring systems korea</corp_eng_name>
@@ -771100,13 +771072,6 @@
         <modify_date>20260323</modify_date>
     </list>
     <list>
-        <corp_code>00489243</corp_code>
-        <corp_name>동아엘텍</corp_name>
-        <corp_eng_name>DONGAELTEKCo.,Ltd</corp_eng_name>
-        <stock_code>088130</stock_code>
-        <modify_date>20260323</modify_date>
-    </list>
-    <list>
         <corp_code>00165413</corp_code>
         <corp_name>롯데케미칼</corp_name>
         <corp_eng_name>LOTTE CHEMICAL CORPORATION</corp_eng_name>
@@ -775493,13 +775458,6 @@
         <corp_name>비티몰</corp_name>
         <corp_eng_name>BT MALL CO.,LTD.</corp_eng_name>
         <stock_code> </stock_code>
-        <modify_date>20250430</modify_date>
-    </list>
-    <list>
-        <corp_code>01375822</corp_code>
-        <corp_name>에이프릴바이오</corp_name>
-        <corp_eng_name>AprilBio Co.,Ltd.</corp_eng_name>
-        <stock_code>397030</stock_code>
         <modify_date>20250430</modify_date>
     </list>
     <list>
@@ -788815,13 +788773,6 @@
         <corp_eng_name>G.U pharm Co., Ltd.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20250424</modify_date>
-    </list>
-    <list>
-        <corp_code>00946146</corp_code>
-        <corp_name>나이스프라퍼티</corp_name>
-        <corp_eng_name>NICE Infra Co.,Ltd.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20250507</modify_date>
     </list>
     <list>
         <corp_code>01922806</corp_code>
@@ -818658,6 +818609,13 @@
         <modify_date>20261204</modify_date>
     </list>
     <list>
+        <corp_code>00415594</corp_code>
+        <corp_name>동국S&amp;C</corp_name>
+        <corp_eng_name>DONGKUK STRUCTURES &amp; CONSTRUCTION COMPANY LIMITED</corp_eng_name>
+        <stock_code>100130</stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
         <corp_code>02052195</corp_code>
         <corp_name>한국흄관공업</corp_name>
         <corp_eng_name>Korea hume pipe Inc.</corp_eng_name>
@@ -819384,6 +819342,13 @@
         <corp_eng_name>KAKAOPAY SECURITIES NO1 SPECIAL PURPOSE ACQUISITION COMPANY</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261116</modify_date>
+    </list>
+    <list>
+        <corp_code>02068956</corp_code>
+        <corp_name>이에이에스제십칠차유동화전문유한회사</corp_name>
+        <corp_eng_name>EAS seventeenth Asset Securitization Specialty Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
     </list>
     <list>
         <corp_code>00981954</corp_code>
@@ -824678,6 +824643,13 @@
         <modify_date>20261124</modify_date>
     </list>
     <list>
+        <corp_code>02069025</corp_code>
+        <corp_name>유앤제팔차유동화전문유한회사</corp_name>
+        <corp_eng_name>UN eighth Securitization Specialty Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
         <corp_code>02032243</corp_code>
         <corp_name>에스에프비</corp_name>
         <corp_eng_name>SFB CO., LTD.</corp_eng_name>
@@ -825894,6 +825866,13 @@
         <corp_eng_name>T-World One Hundred and Thirtieth Securitization Specialty Co.,Ltd</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261201</modify_date>
+    </list>
+    <list>
+        <corp_code>01029394</corp_code>
+        <corp_name>에코마케팅</corp_name>
+        <corp_eng_name>ECHOMARKETING Co.,Ltd.</corp_eng_name>
+        <stock_code>230360</stock_code>
+        <modify_date>20261210</modify_date>
     </list>
     <list>
         <corp_code>02036027</corp_code>
@@ -829949,6 +829928,41 @@
         <modify_date>20261209</modify_date>
     </list>
     <list>
+        <corp_code>02069061</corp_code>
+        <corp_name>엘디제십일차</corp_name>
+        <corp_eng_name>LD11</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>02069070</corp_code>
+        <corp_name>엘디제십삼차</corp_name>
+        <corp_eng_name>LD13</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>02069089</corp_code>
+        <corp_name>지도농업협동조합</corp_name>
+        <corp_eng_name>JIDO</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>02069098</corp_code>
+        <corp_name>더모스트시어즈제이차</corp_name>
+        <corp_eng_name>N</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>02069104</corp_code>
+        <corp_name>엘디제십이차</corp_name>
+        <corp_eng_name>LD12</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
         <corp_code>02036850</corp_code>
         <corp_name>네오펄스</corp_name>
         <corp_eng_name>NeoPulse Co., Ltd</corp_eng_name>
@@ -830402,6 +830416,55 @@
         <corp_eng_name>Aramcokorea. Co., Ltd.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20260910</modify_date>
+    </list>
+    <list>
+        <corp_code>02069113</corp_code>
+        <corp_name>프라임미니트</corp_name>
+        <corp_eng_name>N</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>02069122</corp_code>
+        <corp_name>뉴월드용산제일차</corp_name>
+        <corp_eng_name>N</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>02069131</corp_code>
+        <corp_name>레드포인트파트너스</corp_name>
+        <corp_eng_name>Redpoint Partners</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>02069140</corp_code>
+        <corp_name>신한인사이트제삼차</corp_name>
+        <corp_eng_name>n</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>02069159</corp_code>
+        <corp_name>엘디제십차</corp_name>
+        <corp_eng_name>LD10</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>02069168</corp_code>
+        <corp_name>별내농업협동조합</corp_name>
+        <corp_eng_name>BYEOLLAENONGEOPYEOPDONGJOHAP</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>00875307</corp_code>
+        <corp_name>야스</corp_name>
+        <corp_eng_name>YAS Co., Ltd</corp_eng_name>
+        <stock_code>255440</stock_code>
+        <modify_date>20261210</modify_date>
     </list>
     <list>
         <corp_code>02051053</corp_code>
@@ -834107,6 +834170,27 @@
         <modify_date>20260917</modify_date>
     </list>
     <list>
+        <corp_code>00489243</corp_code>
+        <corp_name>동아엘텍</corp_name>
+        <corp_eng_name>DONGAELTEKCo.,Ltd</corp_eng_name>
+        <stock_code>088130</stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>01060735</corp_code>
+        <corp_name>로지스몬</corp_name>
+        <corp_eng_name>Logis Mon, Inc.</corp_eng_name>
+        <stock_code>223220</stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>01375822</corp_code>
+        <corp_name>에이프릴바이오</corp_name>
+        <corp_eng_name>AprilBio Co.,Ltd.</corp_eng_name>
+        <stock_code>397030</stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
         <corp_code>02058083</corp_code>
         <corp_name>2026기보제이차유동화전문유한회사</corp_name>
         <corp_eng_name>2026 KIBO 2nd Securitization Specialty Co., Ltd.</corp_eng_name>
@@ -834476,6 +834560,20 @@
         <corp_eng_name>Yujin tech1 Co.,Ltd.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261209</modify_date>
+    </list>
+    <list>
+        <corp_code>00403951</corp_code>
+        <corp_name>신영</corp_name>
+        <corp_eng_name>SHINYOUNG CO.,LTD.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>00946146</corp_code>
+        <corp_name>나이스프라퍼티</corp_name>
+        <corp_eng_name>NICE PROPERTY CO., LTD.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
     </list>
     <list>
         <corp_code>01122406</corp_code>
@@ -835049,13 +835147,6 @@
         <corp_name>아이스크림미디어</corp_name>
         <corp_eng_name>i-Scream Media CO., LTD.</corp_eng_name>
         <stock_code>461300</stock_code>
-        <modify_date>20260824</modify_date>
-    </list>
-    <list>
-        <corp_code>00875307</corp_code>
-        <corp_name>야스</corp_name>
-        <corp_eng_name>YAS Co., Ltd</corp_eng_name>
-        <stock_code>255440</stock_code>
         <modify_date>20260824</modify_date>
     </list>
     <list>
@@ -836746,6 +836837,41 @@
         <modify_date>20261029</modify_date>
     </list>
     <list>
+        <corp_code>00613035</corp_code>
+        <corp_name>후레쉬서브</corp_name>
+        <corp_eng_name>Fresh Serve CO.,Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>02068965</corp_code>
+        <corp_name>부안농업협동조합</corp_name>
+        <corp_eng_name>BUAN NONGHYUP</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>02068974</corp_code>
+        <corp_name>조치원농업협동조합</corp_name>
+        <corp_eng_name>Jochiwon Agricultural Cooperative</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>02069016</corp_code>
+        <corp_name>서강화농업협동조합</corp_name>
+        <corp_eng_name>seoganghwanonghyup</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>00446938</corp_code>
+        <corp_name>보나네트웍스</corp_name>
+        <corp_eng_name>BONACAMP Co.,Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
+    </list>
+    <list>
         <corp_code>01109690</corp_code>
         <corp_name>도부</corp_name>
         <corp_eng_name>DOBU Inc.</corp_eng_name>
@@ -837758,13 +837884,6 @@
         <corp_name>나인앤컴퍼니</corp_name>
         <corp_eng_name>Nine &amp; Company Inc.</corp_eng_name>
         <stock_code>366030</stock_code>
-        <modify_date>20260630</modify_date>
-    </list>
-    <list>
-        <corp_code>01029394</corp_code>
-        <corp_name>에코마케팅</corp_name>
-        <corp_eng_name>ECHOMARKETING Co.,Ltd.</corp_eng_name>
-        <stock_code>230360</stock_code>
         <modify_date>20260630</modify_date>
     </list>
     <list>
@@ -839462,13 +839581,6 @@
         <modify_date>20261130</modify_date>
     </list>
     <list>
-        <corp_code>01060735</corp_code>
-        <corp_name>로지스몬</corp_name>
-        <corp_eng_name>Logis Mon, Inc.</corp_eng_name>
-        <stock_code>223220</stock_code>
-        <modify_date>20261130</modify_date>
-    </list>
-    <list>
         <corp_code>02060121</corp_code>
         <corp_name>카이로스스튜디오</corp_name>
         <corp_eng_name>KAIROS STUDIO Co., LTD</corp_eng_name>
@@ -840531,6 +840643,13 @@
         <corp_eng_name>ILJIN HYSOLUS Co., Ltd.</corp_eng_name>
         <stock_code>271940</stock_code>
         <modify_date>20261207</modify_date>
+    </list>
+    <list>
+        <corp_code>02069177</corp_code>
+        <corp_name>에이치에프지육사유동화전문유한회사</corp_name>
+        <corp_eng_name>HFG64 Securitization Specialty Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261210</modify_date>
     </list>
     <list>
         <corp_code>02038423</corp_code>
