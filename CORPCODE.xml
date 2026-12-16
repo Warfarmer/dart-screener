@@ -436234,13 +436234,6 @@
         <modify_date>20220325</modify_date>
     </list>
     <list>
-        <corp_code>01329948</corp_code>
-        <corp_name>맨투맨써비스</corp_name>
-        <corp_eng_name>MAN TO MAN SERVICE CO.,LTD.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20220325</modify_date>
-    </list>
-    <list>
         <corp_code>01175763</corp_code>
         <corp_name>구일일무인경비시스템</corp_name>
         <corp_eng_name>911security</corp_eng_name>
@@ -464020,13 +464013,6 @@
         <corp_code>01675272</corp_code>
         <corp_name>한투에스지제삼호</corp_name>
         <corp_eng_name>Korea Investment &amp; SG No.3 Corporate Restructuring Limited</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20220722</modify_date>
-    </list>
-    <list>
-        <corp_code>01675290</corp_code>
-        <corp_name>카카오임팩트</corp_name>
-        <corp_eng_name>Kakao Impact Foundation</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20220722</modify_date>
     </list>
@@ -590346,13 +590332,6 @@
         <modify_date>20231115</modify_date>
     </list>
     <list>
-        <corp_code>00269852</corp_code>
-        <corp_name>폴라리스오피스</corp_name>
-        <corp_eng_name>Polaris Office Corp.</corp_eng_name>
-        <stock_code>041020</stock_code>
-        <modify_date>20231115</modify_date>
-    </list>
-    <list>
         <corp_code>01797811</corp_code>
         <corp_name>하이라이트풀제칠차</corp_name>
         <corp_eng_name>highlight full 7</corp_eng_name>
@@ -623692,13 +623671,6 @@
         <corp_eng_name>Kalsun Co., Ltd.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20231219</modify_date>
-    </list>
-    <list>
-        <corp_code>00260301</corp_code>
-        <corp_name>삼화회계법인</corp_name>
-        <corp_eng_name>Sam Hwa Accounting Corporation</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20231221</modify_date>
     </list>
     <list>
         <corp_code>01799660</corp_code>
@@ -658683,13 +658655,6 @@
         <corp_code>01459498</corp_code>
         <corp_name>온정에프엔비</corp_name>
         <corp_eng_name>onjung f&amp;b, INC.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20240628</modify_date>
-    </list>
-    <list>
-        <corp_code>01459717</corp_code>
-        <corp_name>콘티테크플루이드코리아</corp_name>
-        <corp_eng_name>COntiTech Fluid Korea</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20240628</modify_date>
     </list>
@@ -749456,13 +749421,6 @@
         <modify_date>20260330</modify_date>
     </list>
     <list>
-        <corp_code>01038693</corp_code>
-        <corp_name>드림시큐리티</corp_name>
-        <corp_eng_name>Dream Security Co.,Ltd.</corp_eng_name>
-        <stock_code>203650</stock_code>
-        <modify_date>20260330</modify_date>
-    </list>
-    <list>
         <corp_code>01067516</corp_code>
         <corp_name>골프존</corp_name>
         <corp_eng_name>GOLFZON Co., Ltd.</corp_eng_name>
@@ -772211,13 +772169,6 @@
         <corp_eng_name>yoonseong business</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20250425</modify_date>
-    </list>
-    <list>
-        <corp_code>00112907</corp_code>
-        <corp_name>코원에너지서비스</corp_name>
-        <corp_eng_name>Ko-one energy service co.,ltd.</corp_eng_name>
-        <stock_code>026870</stock_code>
-        <modify_date>20250428</modify_date>
     </list>
     <list>
         <corp_code>01917974</corp_code>
@@ -818315,6 +818266,34 @@
         <modify_date>20261103</modify_date>
     </list>
     <list>
+        <corp_code>01329948</corp_code>
+        <corp_name>맨투맨</corp_name>
+        <corp_eng_name>MAN TO MAN SERVICE CO.,LTD.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069858</corp_code>
+        <corp_name>가평축산업협동조합</corp_name>
+        <corp_eng_name>Ga-Pyeong Agricultural Cooperative</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069885</corp_code>
+        <corp_name>판부농업협동조합</corp_name>
+        <corp_eng_name>panboononghyup</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>00112907</corp_code>
+        <corp_name>코원에너지서비스</corp_name>
+        <corp_eng_name>Ko-one energy service co.,ltd.</corp_eng_name>
+        <stock_code>026870</stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
         <corp_code>02057020</corp_code>
         <corp_name>이메디슨</corp_name>
         <corp_eng_name>e-Medicine Co Ltd</corp_eng_name>
@@ -818509,13 +818488,6 @@
         <corp_eng_name>SAEGAERO EDUCATION CO., LTD</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20260916</modify_date>
-    </list>
-    <list>
-        <corp_code>02053529</corp_code>
-        <corp_name>대농티앤씨</corp_name>
-        <corp_eng_name>Daenong T&amp;C Corporation</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20260922</modify_date>
     </list>
     <list>
         <corp_code>02005294</corp_code>
@@ -820016,6 +819988,13 @@
         <modify_date>20261014</modify_date>
     </list>
     <list>
+        <corp_code>02053529</corp_code>
+        <corp_name>대농티앤씨</corp_name>
+        <corp_eng_name>Daenong T&amp;C Corporation</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
         <corp_code>01298727</corp_code>
         <corp_name>호산테크</corp_name>
         <corp_eng_name>HOSAN TECH CO.LTD</corp_eng_name>
@@ -820231,6 +820210,27 @@
         <corp_eng_name>JSHOLDINGS</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261026</modify_date>
+    </list>
+    <list>
+        <corp_code>02069964</corp_code>
+        <corp_name>구리농업협동조합</corp_name>
+        <corp_eng_name>Guri National Agricultural Cooperative Federation</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069973</corp_code>
+        <corp_name>김포고촌농업협동조합</corp_name>
+        <corp_eng_name>Gimpo Gochon Nonghyup</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069982</corp_code>
+        <corp_name>일죽농업협동조합</corp_name>
+        <corp_eng_name>ILJUKNONGHYUP</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
     </list>
     <list>
         <corp_code>01534027</corp_code>
@@ -823446,6 +823446,13 @@
         <modify_date>20261214</modify_date>
     </list>
     <list>
+        <corp_code>00260301</corp_code>
+        <corp_name>삼화회계법인</corp_name>
+        <corp_eng_name>Sam Hwa Accounting Corporation</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
         <corp_code>01422227</corp_code>
         <corp_name>스타필드창원</corp_name>
         <corp_eng_name>Starfield Changwon</corp_eng_name>
@@ -824683,6 +824690,13 @@
         <corp_eng_name>UN eighth Securitization Specialty Co., Ltd.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261210</modify_date>
+    </list>
+    <list>
+        <corp_code>02070012</corp_code>
+        <corp_name>엘에스오토모티브모빌리티</corp_name>
+        <corp_eng_name>LS Automotive Mobility CO., Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
     </list>
     <list>
         <corp_code>02032243</corp_code>
@@ -830537,6 +830551,41 @@
         <modify_date>20261211</modify_date>
     </list>
     <list>
+        <corp_code>02069751</corp_code>
+        <corp_name>남대전농업협동조합</corp_name>
+        <corp_eng_name>namdaejoennonghyup</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069760</corp_code>
+        <corp_name>오송농업협동조합</corp_name>
+        <corp_eng_name>Osong Agricultural Cooperative</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069779</corp_code>
+        <corp_name>양평농업협동조합</corp_name>
+        <corp_eng_name>yangpyeongnonghyup</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069946</corp_code>
+        <corp_name>제이디에코코어</corp_name>
+        <corp_eng_name>JD ECOCORE CO., LTD.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>01675290</corp_code>
+        <corp_name>카카오임팩트</corp_name>
+        <corp_eng_name>Kakao Impact Foundation</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
         <corp_code>02051053</corp_code>
         <corp_name>정수테크</corp_name>
         <corp_eng_name>jungsootech.ltd.co</corp_eng_name>
@@ -831265,6 +831314,13 @@
         <modify_date>20261214</modify_date>
     </list>
     <list>
+        <corp_code>00269852</corp_code>
+        <corp_name>폴라리스오피스</corp_name>
+        <corp_eng_name>Polaris Office Corp.</corp_eng_name>
+        <stock_code>041020</stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
         <corp_code>02039990</corp_code>
         <corp_name>보문북항아이시주유소</corp_name>
         <corp_eng_name>BOMOON BUKHANG IC Gas Station Co.Ltd</corp_eng_name>
@@ -831592,6 +831648,83 @@
         <corp_eng_name>UTI INC.</corp_eng_name>
         <stock_code>179900</stock_code>
         <modify_date>20260909</modify_date>
+    </list>
+    <list>
+        <corp_code>01038693</corp_code>
+        <corp_name>드림시큐리티</corp_name>
+        <corp_eng_name>Dream Security Co.,Ltd.</corp_eng_name>
+        <stock_code>203650</stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069788</corp_code>
+        <corp_name>관인농업협동조합</corp_name>
+        <corp_eng_name>kwan in agree co.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069797</corp_code>
+        <corp_name>북상주농업협동조합</corp_name>
+        <corp_eng_name>BUKSANGJU NONGHYUP</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069803</corp_code>
+        <corp_name>석곡농업협동조합</corp_name>
+        <corp_eng_name>SEOKGOKNONGHYUP</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069812</corp_code>
+        <corp_name>대신농업협동조합</corp_name>
+        <corp_eng_name>DAESHINNONGHYUP</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069821</corp_code>
+        <corp_name>신평농업협동조합</corp_name>
+        <corp_eng_name>SINPYEONGNONGHYUP</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069849</corp_code>
+        <corp_name>아우내농업협동조합</corp_name>
+        <corp_eng_name>awoonae</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069876</corp_code>
+        <corp_name>서광주농업협동조합</corp_name>
+        <corp_eng_name>seogwangju nonghyup</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069894</corp_code>
+        <corp_name>퍼즐비</corp_name>
+        <corp_eng_name>PUZZLE.B Inc.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>02069900</corp_code>
+        <corp_name>진건농업협동조합</corp_name>
+        <corp_eng_name>jingunnonghyup</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
+        <corp_code>01459717</corp_code>
+        <corp_name>콘티테크플루이드코리아</corp_name>
+        <corp_eng_name>Neuwerk Korea Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
     </list>
     <list>
         <corp_code>01138364</corp_code>
@@ -841800,6 +841933,13 @@
         <modify_date>20261117</modify_date>
     </list>
     <list>
+        <corp_code>02069991</corp_code>
+        <corp_name>경민종합건설</corp_name>
+        <corp_eng_name>Gyungmin Total Construction ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
+    </list>
+    <list>
         <corp_code>01772593</corp_code>
         <corp_name>스페이셜인베스트먼트</corp_name>
         <corp_eng_name>Space Investment, Inc</corp_eng_name>
@@ -841875,6 +842015,13 @@
         <corp_eng_name>PACM Estate Co.,Ltd.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20260922</modify_date>
+    </list>
+    <list>
+        <corp_code>02069919</corp_code>
+        <corp_name>군자농업협동조합</corp_name>
+        <corp_eng_name>GunJa National Agricultural Cooperative Federation</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261215</modify_date>
     </list>
     <list>
         <corp_code>01587588</corp_code>
