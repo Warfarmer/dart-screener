@@ -563319,13 +563319,6 @@
         <modify_date>20230223</modify_date>
     </list>
     <list>
-        <corp_code>00475736</corp_code>
-        <corp_name>앤알커뮤니케이션</corp_name>
-        <corp_eng_name>NRCommunication</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20230223</modify_date>
-    </list>
-    <list>
         <corp_code>00319810</corp_code>
         <corp_name>삼우에프앤지</corp_name>
         <corp_eng_name>samwoo f&amp;g</corp_eng_name>
@@ -656286,13 +656279,6 @@
         <modify_date>20240628</modify_date>
     </list>
     <list>
-        <corp_code>00187822</corp_code>
-        <corp_name>한국피자헛</corp_name>
-        <corp_eng_name>Pizza Hut Korea Ltd.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20240628</modify_date>
-    </list>
-    <list>
         <corp_code>00188016</corp_code>
         <corp_name>한미에프티</corp_name>
         <corp_eng_name>Hanmi FT Co.,Ltd.</corp_eng_name>
@@ -706518,13 +706504,6 @@
         <modify_date>20240503</modify_date>
     </list>
     <list>
-        <corp_code>00127158</corp_code>
-        <corp_name>씨아이테크</corp_name>
-        <corp_eng_name>CITECH CO.,LTD</corp_eng_name>
-        <stock_code>004920</stock_code>
-        <modify_date>20240503</modify_date>
-    </list>
-    <list>
         <corp_code>01834608</corp_code>
         <corp_name>알티넷</corp_name>
         <corp_eng_name>RTNET</corp_eng_name>
@@ -708259,13 +708238,6 @@
         <corp_eng_name>N</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20241213</modify_date>
-    </list>
-    <list>
-        <corp_code>01850916</corp_code>
-        <corp_name>에이앤젯드림</corp_name>
-        <corp_eng_name>A&amp;Z Dream Co., Ltd</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20240822</modify_date>
     </list>
     <list>
         <corp_code>01862133</corp_code>
@@ -752620,13 +752592,6 @@
         <modify_date>20250514</modify_date>
     </list>
     <list>
-        <corp_code>01930993</corp_code>
-        <corp_name>지평선에너지</corp_name>
-        <corp_eng_name>Horizon Energy</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20250514</modify_date>
-    </list>
-    <list>
         <corp_code>01930504</corp_code>
         <corp_name>상응무역</corp_name>
         <corp_eng_name>SE International</corp_eng_name>
@@ -777089,13 +777054,6 @@
         <corp_name>제테마</corp_name>
         <corp_eng_name>JETEMA Co.,Ltd.</corp_eng_name>
         <stock_code>216080</stock_code>
-        <modify_date>20260401</modify_date>
-    </list>
-    <list>
-        <corp_code>01226410</corp_code>
-        <corp_name>씨앤씨인터내셔널</corp_name>
-        <corp_eng_name>C&amp;C International Co.,Ltd.</corp_eng_name>
-        <stock_code>352480</stock_code>
         <modify_date>20260401</modify_date>
     </list>
     <list>
@@ -808137,13 +808095,6 @@
         <modify_date>20250908</modify_date>
     </list>
     <list>
-        <corp_code>01135039</corp_code>
-        <corp_name>데스틴파워</corp_name>
-        <corp_eng_name>DestinPower Inc.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20250908</modify_date>
-    </list>
-    <list>
         <corp_code>01953259</corp_code>
         <corp_name>제주유레카</corp_name>
         <corp_eng_name>URECARJEJU</corp_eng_name>
@@ -813786,13 +813737,6 @@
         <modify_date>20260304</modify_date>
     </list>
     <list>
-        <corp_code>00932781</corp_code>
-        <corp_name>신세계동대구복합환승센터</corp_name>
-        <corp_eng_name>SHINSEGAE DONGDAEGU CTC INC.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20260304</modify_date>
-    </list>
-    <list>
         <corp_code>01988398</corp_code>
         <corp_name>디비거모유동화전문유한회사</corp_name>
         <corp_eng_name>DB GEOMO</corp_eng_name>
@@ -819190,20 +819134,6 @@
         <modify_date>20261014</modify_date>
     </list>
     <list>
-        <corp_code>02071127</corp_code>
-        <corp_name>인하대학교행복기숙사</corp_name>
-        <corp_eng_name>INHA HAPPY DORM</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20261221</modify_date>
-    </list>
-    <list>
-        <corp_code>02071136</corp_code>
-        <corp_name>미쁘다종합건설</corp_name>
-        <corp_eng_name>mibbuda General Construction Co., Ltd.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20261221</modify_date>
-    </list>
-    <list>
         <corp_code>02071145</corp_code>
         <corp_name>뉴스타순천제일차</corp_name>
         <corp_eng_name>N</corp_eng_name>
@@ -820378,6 +820308,20 @@
         <corp_eng_name>DEVICE CO.,Ltd</corp_eng_name>
         <stock_code>187870</stock_code>
         <modify_date>20261214</modify_date>
+    </list>
+    <list>
+        <corp_code>00187822</corp_code>
+        <corp_name>한국피자헛</corp_name>
+        <corp_eng_name>Pizza Hut Korea Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02066921</corp_code>
+        <corp_name>오토아이티</corp_name>
+        <corp_eng_name>AUTO-IT</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
     </list>
     <list>
         <corp_code>02036735</corp_code>
@@ -824237,6 +824181,34 @@
         <modify_date>20261221</modify_date>
     </list>
     <list>
+        <corp_code>02071923</corp_code>
+        <corp_name>다원트레이드</corp_name>
+        <corp_eng_name>DAWON TRADE CO.,LTD</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02071932</corp_code>
+        <corp_name>브랜뉴위스키</corp_name>
+        <corp_eng_name>Brand New Whisky Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02071941</corp_code>
+        <corp_name>아이비투게더제오차</corp_name>
+        <corp_eng_name>IB Together 5th Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02072083</corp_code>
+        <corp_name>프로젝트솔라제일차</corp_name>
+        <corp_eng_name>Project Solar 1st Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
         <corp_code>02049775</corp_code>
         <corp_name>동명에스앤디</corp_name>
         <corp_eng_name>Dongmyung S&amp;D Co., Ltd.</corp_eng_name>
@@ -824741,6 +824713,13 @@
         <modify_date>20261218</modify_date>
     </list>
     <list>
+        <corp_code>01930993</corp_code>
+        <corp_name>지평선에너지</corp_name>
+        <corp_eng_name>Horizon Energy</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
         <corp_code>02032243</corp_code>
         <corp_name>에스에프비</corp_name>
         <corp_eng_name>SFB CO., LTD.</corp_eng_name>
@@ -825131,6 +825110,13 @@
         <corp_eng_name>ANYTRIM CO., LTD</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261221</modify_date>
+    </list>
+    <list>
+        <corp_code>02067346</corp_code>
+        <corp_name>수니온</corp_name>
+        <corp_eng_name>Sounion Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
     </list>
     <list>
         <corp_code>01185867</corp_code>
@@ -828234,13 +828220,6 @@
         <modify_date>20261118</modify_date>
     </list>
     <list>
-        <corp_code>01085442</corp_code>
-        <corp_name>오건에코텍</corp_name>
-        <corp_eng_name>Organ Eco Tech Co.,Ltd.</corp_eng_name>
-        <stock_code>212310</stock_code>
-        <modify_date>20261118</modify_date>
-    </list>
-    <list>
         <corp_code>00990819</corp_code>
         <corp_name>스튜디오쏠쏠</corp_name>
         <corp_eng_name>Studio Ssolssol Inc.</corp_eng_name>
@@ -830691,6 +830670,34 @@
         <modify_date>20261030</modify_date>
     </list>
     <list>
+        <corp_code>00932781</corp_code>
+        <corp_name>신세계동대구복합환승센터</corp_name>
+        <corp_eng_name>SHINSEGAE DONGDAEGU CTC INC.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>00475736</corp_code>
+        <corp_name>앤알커뮤니케이션</corp_name>
+        <corp_eng_name>NRCommunication</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>01085442</corp_code>
+        <corp_name>오건에코텍</corp_name>
+        <corp_eng_name>Organ Eco Tech Co.,Ltd.</corp_eng_name>
+        <stock_code>212310</stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>01850916</corp_code>
+        <corp_name>에이앤젯드림</corp_name>
+        <corp_eng_name>A&amp;Z Dream Co., Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
         <corp_code>02037831</corp_code>
         <corp_name>팩토리</corp_name>
         <corp_eng_name>factory</corp_eng_name>
@@ -831237,13 +831244,6 @@
         <modify_date>20261203</modify_date>
     </list>
     <list>
-        <corp_code>02067346</corp_code>
-        <corp_name>수니온</corp_name>
-        <corp_eng_name>Sounion Co., Ltd.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20261204</modify_date>
-    </list>
-    <list>
         <corp_code>02067355</corp_code>
         <corp_name>프로젝트플랫폼엔</corp_name>
         <corp_eng_name>Project Platform N Co.,Ltd</corp_eng_name>
@@ -831508,6 +831508,20 @@
         <corp_eng_name>COSMO ROBOTICS CO., Ltd</corp_eng_name>
         <stock_code>439960</stock_code>
         <modify_date>20261126</modify_date>
+    </list>
+    <list>
+        <corp_code>02071765</corp_code>
+        <corp_name>에스에이치아이케이</corp_name>
+        <corp_eng_name>SH-IK Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02071817</corp_code>
+        <corp_name>신세계몰</corp_name>
+        <corp_eng_name>SHINSEGAEMALL Corp.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
     </list>
     <list>
         <corp_code>02051318</corp_code>
@@ -834142,6 +834156,13 @@
         <modify_date>20261120</modify_date>
     </list>
     <list>
+        <corp_code>02071950</corp_code>
+        <corp_name>금호워터풍경채제일차</corp_name>
+        <corp_eng_name>KumhoWaterPunggyeongchae First Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
         <corp_code>00527491</corp_code>
         <corp_name>하이드로리튬</corp_name>
         <corp_eng_name>Hydro Lithium Inc</corp_eng_name>
@@ -834378,6 +834399,90 @@
         <corp_eng_name>BandoEngineering</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20260914</modify_date>
+    </list>
+    <list>
+        <corp_code>02071969</corp_code>
+        <corp_name>뉴스타업타운제일차</corp_name>
+        <corp_eng_name>New Star Uptown 1st Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02071978</corp_code>
+        <corp_name>뉴월드가산제오차</corp_name>
+        <corp_eng_name>New World Gasan 5th Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02071987</corp_code>
+        <corp_name>더에이치온제삼차</corp_name>
+        <corp_eng_name>The H-On 3rd Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02071996</corp_code>
+        <corp_name>르네상스지엠제오차</corp_name>
+        <corp_eng_name>Renaissance GM 5th Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02072001</corp_code>
+        <corp_name>르네상스지엠제칠차</corp_name>
+        <corp_eng_name>Renaissance GM 7th Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02072010</corp_code>
+        <corp_name>센티넬지엠제십육차</corp_name>
+        <corp_eng_name>Sentinel GM 16th Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02072029</corp_code>
+        <corp_name>센티넬지엠제십칠차</corp_name>
+        <corp_eng_name>Sentinel GM 17th Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02072038</corp_code>
+        <corp_name>센티넬지엠제십팔차</corp_name>
+        <corp_eng_name>Sentinel GM 18th Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02072047</corp_code>
+        <corp_name>센티넬지엠제이십일차</corp_name>
+        <corp_eng_name>Sentinel GM 21st Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02072056</corp_code>
+        <corp_name>센티넬지엠제이십이차</corp_name>
+        <corp_eng_name>Sentinel GM 22nd Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02072065</corp_code>
+        <corp_name>케이엔비제이차</corp_name>
+        <corp_eng_name>KNB 2nd Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02072074</corp_code>
+        <corp_name>키움크로쓰제일차</corp_name>
+        <corp_eng_name>Kiwoom Cross 1st Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
     </list>
     <list>
         <corp_code>02035408</corp_code>
@@ -834944,13 +835049,6 @@
         <corp_name>화랑관사비티엘</corp_name>
         <corp_eng_name>Hwarangkwansa BTL Co., Ltd.</corp_eng_name>
         <stock_code> </stock_code>
-        <modify_date>20261209</modify_date>
-    </list>
-    <list>
-        <corp_code>00403793</corp_code>
-        <corp_name>바이브컴퍼니</corp_name>
-        <corp_eng_name>VAIV company Inc.</corp_eng_name>
-        <stock_code>301300</stock_code>
         <modify_date>20261209</modify_date>
     </list>
     <list>
@@ -836606,6 +836704,13 @@
         <modify_date>20261103</modify_date>
     </list>
     <list>
+        <corp_code>02071136</corp_code>
+        <corp_name>미쁘다종합건설</corp_name>
+        <corp_eng_name>mibbuda General Construction Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
         <corp_code>02070942</corp_code>
         <corp_name>대화농업협동조합</corp_name>
         <corp_eng_name>Daehwanonghyup</corp_eng_name>
@@ -837115,6 +837220,34 @@
         <corp_eng_name>MISO Info Tech Inc.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261221</modify_date>
+    </list>
+    <list>
+        <corp_code>00127158</corp_code>
+        <corp_name>씨아이테크</corp_name>
+        <corp_eng_name>CITECH CO.,LTD</corp_eng_name>
+        <stock_code>004920</stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>00403793</corp_code>
+        <corp_name>바이브컴퍼니</corp_name>
+        <corp_eng_name>VAIV company Inc.</corp_eng_name>
+        <stock_code>301300</stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>01226410</corp_code>
+        <corp_name>씨앤씨인터내셔널</corp_name>
+        <corp_eng_name>C&amp;C International Co.,Ltd.</corp_eng_name>
+        <stock_code>352480</stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>01135039</corp_code>
+        <corp_name>데스틴파워</corp_name>
+        <corp_eng_name>DestinPower Inc.</corp_eng_name>
+        <stock_code>273940</stock_code>
+        <modify_date>20261222</modify_date>
     </list>
     <list>
         <corp_code>02064011</corp_code>
@@ -837892,6 +838025,13 @@
         <corp_eng_name>HYEAN INDUSTRIAL DEVELOPMENT CO., LTD.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261030</modify_date>
+    </list>
+    <list>
+        <corp_code>02071631</corp_code>
+        <corp_name>뉴스타성동유동화전문유한회사</corp_name>
+        <corp_eng_name>Newstar Seongdong Securitization Specialty Co.,Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
     </list>
     <list>
         <corp_code>02036674</corp_code>
@@ -839931,13 +840071,6 @@
         <modify_date>20261127</modify_date>
     </list>
     <list>
-        <corp_code>02066921</corp_code>
-        <corp_name>오토아이티</corp_name>
-        <corp_eng_name>AUTO-IT</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20261202</modify_date>
-    </list>
-    <list>
         <corp_code>01083462</corp_code>
         <corp_name>재권</corp_name>
         <corp_eng_name>Jeakwon co., Ltd.</corp_eng_name>
@@ -840041,6 +840174,13 @@
         <corp_eng_name>ONHEAL PARTNERS</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261020</modify_date>
+    </list>
+    <list>
+        <corp_code>02071622</corp_code>
+        <corp_name>메리츠오토제십이차유동화전문유한회사</corp_name>
+        <corp_eng_name>Meritz Auto Twelfth Securitization Specialty Company Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
     </list>
     <list>
         <corp_code>01827246</corp_code>
@@ -841534,6 +841674,34 @@
         <modify_date>20260908</modify_date>
     </list>
     <list>
+        <corp_code>02071543</corp_code>
+        <corp_name>비엔더블유살투스제2호사모투자</corp_name>
+        <corp_eng_name>bnw Saltus No.2 Private Equity Fund</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02071552</corp_code>
+        <corp_name>뉴에픽베이스</corp_name>
+        <corp_eng_name>NEW EPIC BASE Co. Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02071127</corp_code>
+        <corp_name>인하대학교행복기숙사</corp_name>
+        <corp_eng_name>INHA HAPPY DORM</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02071598</corp_code>
+        <corp_name>글래머러스인터내셔널인베스트먼트리미티드</corp_name>
+        <corp_eng_name>GLAMOROUS INTERNATIONAL INVESTMENT LIMITED</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
+    </list>
+    <list>
         <corp_code>02043948</corp_code>
         <corp_name>크레딧솔루션제십일차</corp_name>
         <corp_eng_name>CreditSolution11th</corp_eng_name>
@@ -842351,6 +842519,13 @@
         <corp_eng_name>Daejeondoangabcheon4 REIT Co.,LTd</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261218</modify_date>
+    </list>
+    <list>
+        <corp_code>02071507</corp_code>
+        <corp_name>모서농업협동조합</corp_name>
+        <corp_eng_name>moseo nonghyup</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261222</modify_date>
     </list>
     <list>
         <corp_code>01772593</corp_code>
