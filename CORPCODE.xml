@@ -74474,13 +74474,6 @@
         <modify_date>20170630</modify_date>
     </list>
     <list>
-        <corp_code>00808280</corp_code>
-        <corp_name>씨엘케이파트너스</corp_name>
-        <corp_eng_name>CLK Partners.Co.,Ltd</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20170630</modify_date>
-    </list>
-    <list>
         <corp_code>00961765</corp_code>
         <corp_name>다모아전자</corp_name>
         <corp_eng_name>DAMOA ELECTRONICS CO LTD</corp_eng_name>
@@ -425643,13 +425636,6 @@
         <modify_date>20220228</modify_date>
     </list>
     <list>
-        <corp_code>01386299</corp_code>
-        <corp_name>신영포르투</corp_name>
-        <corp_eng_name>ShinYoung Portu co.,Ltd </corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20220228</modify_date>
-    </list>
-    <list>
         <corp_code>01579385</corp_code>
         <corp_name>참존산업개발</corp_name>
         <corp_eng_name>CHARM ZONE Industrial Development Co.,Ltd</corp_eng_name>
@@ -615931,13 +615917,6 @@
         <modify_date>20240219</modify_date>
     </list>
     <list>
-        <corp_code>01515864</corp_code>
-        <corp_name>넥스트칩</corp_name>
-        <corp_eng_name>Nextchip Co., Ltd.</corp_eng_name>
-        <stock_code>396270</stock_code>
-        <modify_date>20240219</modify_date>
-    </list>
-    <list>
         <corp_code>01513404</corp_code>
         <corp_name>하나머스트7호기업인수목적</corp_name>
         <corp_eng_name>Hana Must Seven Special Purpose Acquisition Company</corp_eng_name>
@@ -696557,13 +696536,6 @@
         <modify_date>20241227</modify_date>
     </list>
     <list>
-        <corp_code>00123286</corp_code>
-        <corp_name>비에스보성</corp_name>
-        <corp_eng_name>BS Bosung Inc.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20241227</modify_date>
-    </list>
-    <list>
         <corp_code>01220434</corp_code>
         <corp_name>푸른파트너스자산운용</corp_name>
         <corp_eng_name>Pureun Parterners Asset Management</corp_eng_name>
@@ -749358,13 +749330,6 @@
         <modify_date>20250917</modify_date>
     </list>
     <list>
-        <corp_code>00566418</corp_code>
-        <corp_name>엠디에스코리아</corp_name>
-        <corp_eng_name>MDS KOREA CO., LTD.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20250918</modify_date>
-    </list>
-    <list>
         <corp_code>01956982</corp_code>
         <corp_name>파트너스제일차</corp_name>
         <corp_eng_name>partners 1st Co.,Ltd</corp_eng_name>
@@ -784008,13 +783973,6 @@
         <modify_date>20260310</modify_date>
     </list>
     <list>
-        <corp_code>00501970</corp_code>
-        <corp_name>퀀타피아</corp_name>
-        <corp_eng_name>QUANTAPIA INC.</corp_eng_name>
-        <stock_code>078940</stock_code>
-        <modify_date>20260310</modify_date>
-    </list>
-    <list>
         <corp_code>00172945</corp_code>
         <corp_name>동일스틸럭스</corp_name>
         <corp_eng_name>DONGIL STEELUX CO., LTD.</corp_eng_name>
@@ -797448,13 +797406,6 @@
         <modify_date>20251201</modify_date>
     </list>
     <list>
-        <corp_code>00116426</corp_code>
-        <corp_name>이렘</corp_name>
-        <corp_eng_name>IREM Co.,Ltd.</corp_eng_name>
-        <stock_code>009730</stock_code>
-        <modify_date>20251202</modify_date>
-    </list>
-    <list>
         <corp_code>01968668</corp_code>
         <corp_name>엠와이지</corp_name>
         <corp_eng_name>MYG Limited</corp_eng_name>
@@ -807605,13 +807556,6 @@
         <modify_date>20260226</modify_date>
     </list>
     <list>
-        <corp_code>01813173</corp_code>
-        <corp_name>이도클럽디대구</corp_name>
-        <corp_eng_name>YIDO CLUBD DAEGU CO., LTD.,</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20260226</modify_date>
-    </list>
-    <list>
         <corp_code>01897430</corp_code>
         <corp_name>경북미래배움터</corp_name>
         <corp_eng_name>kyoungbukmiraibaiumteo</corp_eng_name>
@@ -810681,13 +810625,6 @@
         <corp_code>00603199</corp_code>
         <corp_name>오케이인베스트먼트파트너스</corp_name>
         <corp_eng_name>OK Investment Partners</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20260304</modify_date>
-    </list>
-    <list>
-        <corp_code>01532898</corp_code>
-        <corp_name>프뢰벨행복나누기</corp_name>
-        <corp_eng_name>Froebel Haengboknanugi Co., Ltd</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20260304</modify_date>
     </list>
@@ -818833,6 +818770,13 @@
         <modify_date>20261221</modify_date>
     </list>
     <list>
+        <corp_code>00501970</corp_code>
+        <corp_name>퀀타피아</corp_name>
+        <corp_eng_name>QUANTAPIA INC.</corp_eng_name>
+        <stock_code>078940</stock_code>
+        <modify_date>20261223</modify_date>
+    </list>
+    <list>
         <corp_code>00981954</corp_code>
         <corp_name>케이티스포츠</corp_name>
         <corp_eng_name>kt sports</corp_eng_name>
@@ -818875,11 +818819,11 @@
         <modify_date>20261029</modify_date>
     </list>
     <list>
-        <corp_code>01437858</corp_code>
-        <corp_name>진시스템</corp_name>
-        <corp_eng_name>Genesystem Co., Ltd</corp_eng_name>
-        <stock_code>363250</stock_code>
-        <modify_date>20261209</modify_date>
+        <corp_code>00808280</corp_code>
+        <corp_name>플래티넘피앤아이</corp_name>
+        <corp_eng_name>CLK Partners.Co.,Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261223</modify_date>
     </list>
     <list>
         <corp_code>02048484</corp_code>
@@ -820576,13 +820520,6 @@
         <modify_date>20260630</modify_date>
     </list>
     <list>
-        <corp_code>00276083</corp_code>
-        <corp_name>피노</corp_name>
-        <corp_eng_name>FINO INC.</corp_eng_name>
-        <stock_code>033790</stock_code>
-        <modify_date>20260806</modify_date>
-    </list>
-    <list>
         <corp_code>02061139</corp_code>
         <corp_name>빅토리제일차</corp_name>
         <corp_eng_name>n</corp_eng_name>
@@ -821671,13 +821608,6 @@
         <corp_code>02066736</corp_code>
         <corp_name>엠씨유제십일차유동화전문유한회사</corp_name>
         <corp_eng_name>MCU 11th Securitization Specialty Co., Ltd.</corp_eng_name>
-        <stock_code> </stock_code>
-        <modify_date>20261202</modify_date>
-    </list>
-    <list>
-        <corp_code>02066745</corp_code>
-        <corp_name>메트로스펙트럼</corp_name>
-        <corp_eng_name>Metrospectrum Co.,Ltd</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261202</modify_date>
     </list>
@@ -823516,6 +823446,13 @@
         <modify_date>20261217</modify_date>
     </list>
     <list>
+        <corp_code>01532898</corp_code>
+        <corp_name>프뢰벨행복나누기</corp_name>
+        <corp_eng_name>Froebel Haengboknanugi Co., Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261223</modify_date>
+    </list>
+    <list>
         <corp_code>00117337</corp_code>
         <corp_name>동양</corp_name>
         <corp_eng_name>TONGYANG Inc</corp_eng_name>
@@ -824209,6 +824146,13 @@
         <modify_date>20261222</modify_date>
     </list>
     <list>
+        <corp_code>02072108</corp_code>
+        <corp_name>코람코프라임에셋위탁관리모부동산투자회사</corp_name>
+        <corp_eng_name>KORAMCO PRIME ASSET MO REIT</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261223</modify_date>
+    </list>
+    <list>
         <corp_code>02049775</corp_code>
         <corp_name>동명에스앤디</corp_name>
         <corp_eng_name>Dongmyung S&amp;D Co., Ltd.</corp_eng_name>
@@ -824718,6 +824662,20 @@
         <corp_eng_name>Horizon Energy</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>01515864</corp_code>
+        <corp_name>넥스트칩</corp_name>
+        <corp_eng_name>Nextchip Co., Ltd.</corp_eng_name>
+        <stock_code>396270</stock_code>
+        <modify_date>20261223</modify_date>
+    </list>
+    <list>
+        <corp_code>00123286</corp_code>
+        <corp_name>비에스보성</corp_name>
+        <corp_eng_name>BS Bosung Inc.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261223</modify_date>
     </list>
     <list>
         <corp_code>02032243</corp_code>
@@ -826237,6 +826195,27 @@
         <corp_eng_name>YONGFILM INC.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261130</modify_date>
+    </list>
+    <list>
+        <corp_code>02072515</corp_code>
+        <corp_name>위비아로마제일차</corp_name>
+        <corp_eng_name>WIBIAROMA FIRST CO.,LTD.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261223</modify_date>
+    </list>
+    <list>
+        <corp_code>02072524</corp_code>
+        <corp_name>플라잉메가캐리어제이차</corp_name>
+        <corp_eng_name>Flying Mega Carrier No.2 Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261223</modify_date>
+    </list>
+    <list>
+        <corp_code>02072533</corp_code>
+        <corp_name>플라잉메가캐리어제삼차</corp_name>
+        <corp_eng_name>Flying Mega Carrier No.3 Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261223</modify_date>
     </list>
     <list>
         <corp_code>02039699</corp_code>
@@ -830614,6 +830593,13 @@
         <modify_date>20261216</modify_date>
     </list>
     <list>
+        <corp_code>02072506</corp_code>
+        <corp_name>케이제이에이치유통</corp_name>
+        <corp_eng_name>KJH TRADE CORPORATION CO.,LTD</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261223</modify_date>
+    </list>
+    <list>
         <corp_code>02051053</corp_code>
         <corp_name>정수테크</corp_name>
         <corp_eng_name>jungsootech.ltd.co</corp_eng_name>
@@ -830759,6 +830745,13 @@
         <corp_eng_name>MSH 7th Securitization Specialty Co., Ltd.</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261211</modify_date>
+    </list>
+    <list>
+        <corp_code>01813173</corp_code>
+        <corp_name>비에스떠블유파트너스</corp_name>
+        <corp_eng_name>BSW Partners Co., Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261223</modify_date>
     </list>
     <list>
         <corp_code>02065524</corp_code>
@@ -832761,6 +832754,20 @@
         <corp_eng_name>ms2nd corporation</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261026</modify_date>
+    </list>
+    <list>
+        <corp_code>02072542</corp_code>
+        <corp_name>킵고잉제일차</corp_name>
+        <corp_eng_name>Keep going the 1st Co., Ltd.</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261223</modify_date>
+    </list>
+    <list>
+        <corp_code>01386299</corp_code>
+        <corp_name>고성바이오온</corp_name>
+        <corp_eng_name>Goseong BioON Co., Ltd. </corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261223</modify_date>
     </list>
     <list>
         <corp_code>00249830</corp_code>
@@ -837908,6 +837915,13 @@
         <modify_date>20261125</modify_date>
     </list>
     <list>
+        <corp_code>02072551</corp_code>
+        <corp_name>케이에스비튜젠</corp_name>
+        <corp_eng_name>KSB TUGEN Co., Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261223</modify_date>
+    </list>
+    <list>
         <corp_code>02050072</corp_code>
         <corp_name>멀티솔루션코어</corp_name>
         <corp_eng_name>multisolution core co., ltd</corp_eng_name>
@@ -839089,6 +839103,27 @@
         <corp_eng_name>DAEA TI CO., LTD.</corp_eng_name>
         <stock_code>045390</stock_code>
         <modify_date>20260910</modify_date>
+    </list>
+    <list>
+        <corp_code>00276083</corp_code>
+        <corp_name>피노</corp_name>
+        <corp_eng_name>FINO INC.</corp_eng_name>
+        <stock_code>033790</stock_code>
+        <modify_date>20261223</modify_date>
+    </list>
+    <list>
+        <corp_code>01437858</corp_code>
+        <corp_name>진시스템</corp_name>
+        <corp_eng_name>Genesystem Co., Ltd</corp_eng_name>
+        <stock_code>363250</stock_code>
+        <modify_date>20261223</modify_date>
+    </list>
+    <list>
+        <corp_code>00566418</corp_code>
+        <corp_name>엠디에스코리아</corp_name>
+        <corp_eng_name>MDS Korea Co., Ltd.</corp_eng_name>
+        <stock_code>0159M0</stock_code>
+        <modify_date>20261223</modify_date>
     </list>
     <list>
         <corp_code>01781485</corp_code>
@@ -841700,6 +841735,20 @@
         <corp_eng_name>GLAMOROUS INTERNATIONAL INVESTMENT LIMITED</corp_eng_name>
         <stock_code> </stock_code>
         <modify_date>20261222</modify_date>
+    </list>
+    <list>
+        <corp_code>02066745</corp_code>
+        <corp_name>메트로스펙트럼</corp_name>
+        <corp_eng_name>Metrospectrum Co.,Ltd</corp_eng_name>
+        <stock_code> </stock_code>
+        <modify_date>20261223</modify_date>
+    </list>
+    <list>
+        <corp_code>00116426</corp_code>
+        <corp_name>이렘</corp_name>
+        <corp_eng_name>IREM Co.,Ltd.</corp_eng_name>
+        <stock_code>009730</stock_code>
+        <modify_date>20261223</modify_date>
     </list>
     <list>
         <corp_code>02043948</corp_code>
